@@ -1,0 +1,21 @@
+*{
+margin: 0%;
+}
+
+form{
+    width: 100%;
+     padding: 150px;
+     margin-left: 200px;
+}
+.box{
+    background-color: aliceblue;
+    box-shadow: 0px  3px ;
+    border: 1px solid black;
+    border-radius: 12px;
+    width: 450px;
+    padding: 20px;
+    padding-left: 50px;
+}
+.input{
+    width: 250px;
+}

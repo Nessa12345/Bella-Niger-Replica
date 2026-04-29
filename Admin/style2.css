@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+}
+.mynav{
+   background-color: black;
+   position: fixed;
+   width: 120px;
+   height: 100%;
+   
+}
+.nav-ul li a{
+color: white;
+margin-top: 30px;
+}
+.contain{
+    margin-left: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    font-size: small;
+
+}
+.form{
+padding: 120px;
+margin-left: 100px; 
+}
